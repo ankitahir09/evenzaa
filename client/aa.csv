@@ -1,0 +1,4 @@
+name,email,role,department,studentId,password
+Alice Johnson,alice@example.com,Organizer,CS,2343,
+Bob Singh,bob@example.com,,CE,123,
+Carol Chen,carol@example.com,Attendee,EE,2345,
